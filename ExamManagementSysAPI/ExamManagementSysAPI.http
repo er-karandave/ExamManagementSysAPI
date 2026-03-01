@@ -1,0 +1,6 @@
+@ExamManagementSysAPI_HostAddress = http://localhost:5272
+
+GET {{ExamManagementSysAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
